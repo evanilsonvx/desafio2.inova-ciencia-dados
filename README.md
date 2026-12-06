@@ -2,6 +2,8 @@
 
 # Desafio 02 — Investigue uma pergunta com Python
 
+**Equipe SuperTech**
+
 Análise exploratória dos pedidos de uma loja de roupas online da Grande São Luís (agosto a outubro de 2026), feita para a trilha de Ciência de Dados.
 
 ## Integrantes
