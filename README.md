@@ -46,3 +46,13 @@ jupyter notebook analise_loja_roupas.ipynb
 ```
 
 No Jupyter, use **Kernel → Reiniciar e executar tudo**. O notebook lê a base pelo caminho relativo `dados/loja_roupas_online.csv`.
+
+## Arquivos
+- `dados/loja_roupas_online.csv`: base original, sem alterações
+- `dados/loja_roupas_online_tratado.csv`: base depois da limpeza (418 pedidos)
+- `analise_loja_roupas.ipynb`: notebook com a análise completa, tabelas e gráficos
+- `requirements.txt`: bibliotecas necessárias para rodar o notebook
+
+## Como rodar
+- **Só ver:** abra o notebook aqui no GitHub; as tabelas e os gráficos aparecem sem instalar nada.
+- **No computador:** com Python 3.10+, baixe o repositório, rode `pip install -r requirements.txt`, abra o Jupyter e use "Reiniciar e executar tudo". O notebook precisa ficar na mesma pasta que `dados/`.
